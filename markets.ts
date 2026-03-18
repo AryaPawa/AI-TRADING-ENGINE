@@ -1,0 +1,25 @@
+export const MARKETS = {
+    "BTC": {
+        "marketId": 1,
+        "qtyDecimals": 100000,
+        "priceDecimals": 10,
+        "clientOrderIndex": 0
+       
+
+    }, 
+    "ETH": {
+        "marketId": 0,
+        "priceDecimals": 100,
+        "qtyDecimals": 10000,
+        "clientOrderIndex": 1
+      
+    },
+    "SOL": {
+        "marketId": 2,
+        "priceDecimals": 1000,
+        "qtyDecimals": 1000,
+        "clientOrderIndex": 2
+      
+    }
+
+}

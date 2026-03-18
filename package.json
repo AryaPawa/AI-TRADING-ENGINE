@@ -1,0 +1,17 @@
+{
+  "name": "ai-trading-bot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^1.5.4",
+    "ai": "^5.0.116",
+    "prisma": "^7.2.0"
+  }
+}
